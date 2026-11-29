@@ -23,3 +23,11 @@ CONTACT_EMAIL = os.getenv("CONTACT_EMAIL", "etudiant@keyce.fr")
 # User-Agents exigés par l'énoncé (Mission 1)
 UA_WOURI = f"VigieWouri/1.0 (+{WOURI_GROUPE}; {CONTACT_EMAIL})"
 UA_COMMONS = f"VigieWouriBot/1.0 (https://keyce-informatique.fr; {CONTACT_EMAIL}) httpx2"
+
+
+import pytesseract
+if os.name == "nt":
+    tesseract_win = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    if os.path.exists(tesseract_win):
+        pytesseract.pytesseract.tesseract_cmd = tesseract_win
+
