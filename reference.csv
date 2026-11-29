@@ -1,0 +1,36 @@
+annonce,titre,prix_saisi,prix_affiche_reel,url
+A0001,Les saisons d'Ebolowa,2000.0,2000.0,http://127.0.0.1:8000/annonce/les-saisons-d-ebolowa-a0001
+A0002,La route du Nyong,7500.0,7500.0,http://127.0.0.1:8000/annonce/la-route-du-nyong-a0002
+A0003,Les enfants des pêcheurs,13000.0,13000.0,http://127.0.0.1:8000/annonce/les-enfants-des-pecheurs-a0003
+A0004,Le silence du Wouri,21500.0,21500.0,http://127.0.0.1:8000/annonce/le-silence-du-wouri-a0004
+A0005,Le chant de Bonabéri,8500.0,8500.0,http://127.0.0.1:8000/annonce/le-chant-de-bonaberi-a0005
+A0006,Le jardin de Foumban,20500.0,20500.0,http://127.0.0.1:8000/annonce/le-jardin-de-foumban-a0006
+A0007,La route du Mont Cameroun,20500.0,20500.0,http://127.0.0.1:8000/annonce/la-route-du-mont-cameroun-a0007
+A0008,La saison du Mont Cameroun,24000.0,24000.0,http://127.0.0.1:8000/annonce/la-saison-du-mont-cameroun-a0008
+A0009,Le silence de Foumban,13500.0,13500.0,http://127.0.0.1:8000/annonce/le-silence-de-foumban-a0009
+A0010,La route du quartier,2000.0,2000.0,http://127.0.0.1:8000/annonce/la-route-du-quartier-a0010
+A0011,La pirogue de ma mère,7000.0,7000.0,http://127.0.0.1:8000/annonce/la-pirogue-de-ma-mere-a0011
+A0012,Le marché du Nyong,23500.0,23500.0,http://127.0.0.1:8000/annonce/le-marche-du-nyong-a0012
+A0013,Le dernier train de ma mère,4500.0,4500.0,http://127.0.0.1:8000/annonce/le-dernier-train-de-ma-mere-a0013
+A0014,Le chant du Mont Cameroun,9500.0,9500.0,http://127.0.0.1:8000/annonce/le-chant-du-mont-cameroun-a0014
+A0015,Les enfants de la pluie,4500.0,4500.0,http://127.0.0.1:8000/annonce/les-enfants-de-la-pluie-a0015
+A0016,Le jardin de la pluie,7000.0,7000.0,http://127.0.0.1:8000/annonce/le-jardin-de-la-pluie-a0016
+A0017,Les promesses des pêcheurs,22000.0,22000.0,http://127.0.0.1:8000/annonce/les-promesses-des-pecheurs-a0017
+A0018,La maison du Nyong,3000.0,3000.0,http://127.0.0.1:8000/annonce/la-maison-du-nyong-a0018
+A0019,Le jardin des pêcheurs,11000.0,11000.0,http://127.0.0.1:8000/annonce/le-jardin-des-pecheurs-a0019
+A0020,Le marché du quartier,20000.0,20000.0,http://127.0.0.1:8000/annonce/le-marche-du-quartier-a0020
+A0021,Le dernier train des collines,15000.0,15000.0,http://127.0.0.1:8000/annonce/le-dernier-train-des-collines-a0021
+A0022,Les lettres de la Sanaga,24500.0,24500.0,http://127.0.0.1:8000/annonce/les-lettres-de-la-sanaga-a0022
+A0023,Les rives des tisserands,6000.0,6000.0,http://127.0.0.1:8000/annonce/les-rives-des-tisserands-a0023
+A0024,Le jardin des tisserands,21000.0,21000.0,http://127.0.0.1:8000/annonce/le-jardin-des-tisserands-a0024
+A0025,La mémoire d'Ebolowa,23500.0,23500.0,http://127.0.0.1:8000/annonce/la-memoire-d-ebolowa-a0025
+A0026,La maison des manguiers,23500.0,23500.0,http://127.0.0.1:8000/annonce/la-maison-des-manguiers-a0026
+A0027,La nuit de la Sanaga,2500.0,2500.0,http://127.0.0.1:8000/annonce/la-nuit-de-la-sanaga-a0027
+A0028,Le fleuve du quartier,19500.0,17500.0,http://127.0.0.1:8000/annonce/le-fleuve-du-quartier-a0028
+A0029,Les saisons de la Sanaga,16000.0,16000.0,http://127.0.0.1:8000/annonce/les-saisons-de-la-sanaga-a0029
+A0030,Le silence de Bonabéri,24000.0,24000.0,http://127.0.0.1:8000/annonce/le-silence-de-bonaberi-a0030
+A0031,Le silence du Mont Cameroun,9500.0,9500.0,http://127.0.0.1:8000/annonce/le-silence-du-mont-cameroun-a0031
+A0032,Le jardin de ma mère,1500.0,1500.0,http://127.0.0.1:8000/annonce/le-jardin-de-ma-mere-a0032
+A0033,Les saisons du Mont Cameroun,6000.0,6000.0,http://127.0.0.1:8000/annonce/les-saisons-du-mont-cameroun-a0033
+A0034,Le marché du Mont Cameroun,13500.0,13500.0,http://127.0.0.1:8000/annonce/le-marche-du-mont-cameroun-a0034
+A0035,Les voix de Bonabéri,20000.0,20000.0,http://127.0.0.1:8000/annonce/les-voix-de-bonaberi-a0035
