@@ -1,0 +1,10 @@
+httpx2
+python-dotenv
+pydantic
+scrapy
+playwright
+pillow
+imagehash
+pytesseract
+pytest
+pytest-asyncio
