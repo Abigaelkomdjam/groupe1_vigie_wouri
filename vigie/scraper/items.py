@@ -72,11 +72,16 @@ class PhotoPartenaire(ModeleVigie):
 
 
 class Controle(ModeleVigie):
-    """controles(chemin, jeton, jour, source)."""
+    """controles(chemin, jeton, jour, source).
+
+    source dit ou le jeton a ete trouve : dans le HTML (mission 2), dans une
+    reponse de l'API interne (mission 3), dans les metadonnees d'une image
+    (mission 4) ou seulement dans le rendu visuel de la page (mission 5).
+    """
     chemin: str = Field(min_length=1)
     jeton: str = Field(min_length=1)
     jour: date
-    source: str = Field(pattern=r"^(html|image|rendu)$")
+    source: str = Field(pattern=r"^(html|api|image|rendu)$")
 
 
 MODELES = {
