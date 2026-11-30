@@ -1,4 +1,4 @@
-# Vigie Wouri Marketplace — Missions 4 et 6
+# Vigie Wouri Marketplace 
 
 Plateforme qui collecte chaque jour les annonces du site Wouri Marketplace et leurs
 images, capture les pages, lit les prix affichés et produit un rapport pour la
