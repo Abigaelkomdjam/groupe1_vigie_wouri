@@ -1,15 +1,36 @@
 # Rapport Vigie Wouri Marketplace — 2026-11-30 (Groupe G01)
 
 ## 1. Synthèse de l'exécution (Mission 6)
-- **Annonces collectées :** 0
+- **Annonces collectées :** 154
 - **Images téléchargées :** 954
-- **Captures réalisées :** 0
-- **Annonces suspectes signalées :** 0
+- **Captures réalisées :** 154
+- **Annonces suspectes signalées :** 21
 - **Images Wikimedia Commons retenues :** 20
 
 ## 2. Annonces suspectes signalées
 | Annonce | Titre | Partenaire | Prix saisi | Prix lu OCR | Statut | Miniature |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| A0010 | La route du quartier | Librairie Mont Fébé | 2000.0 | 2000.0 | suspecte: photo_identique(A0049) | ![A0010](miniatures/A0010_2026-11-30.png) |
+| A0023 | Les rives des tisserands | La Case aux Livres | 6000.0 | 6000.0 | suspecte: photo_identique(A0134) | ![A0023](miniatures/A0023_2026-11-30.png) |
+| A0028 | Le fleuve du quartier | Le Coin du Lecteur | 19500.0 | 17500.0 | suspecte: ecart_prix | ![A0028](miniatures/A0028_2026-11-30.png) |
+| A0041 | Le jardin de Kribi | Bouquinerie Ndé | 17500.0 | 17500.0 | suspecte: photo_identique(A0059) | ![A0041](miniatures/A0041_2026-11-30.png) |
+| A0042 | Le dernier train du Mont Cameroun | Librairie Mont Fébé | 14000.0 | 14000.0 | suspecte: photo_identique(A0109) | ![A0042](miniatures/A0042_2026-11-30.png) |
+| A0049 | Les ombres du Wouri | Le Grenier de la Mifi | 8500.0 | 8500.0 | suspecte: photo_identique(A0010) | ![A0049](miniatures/A0049_2026-11-30.png) |
+| A0059 | Le fleuve des anciens | La Case aux Livres | 9000.0 | 9000.0 | suspecte: photo_identique(A0041) | ![A0059](miniatures/A0059_2026-11-30.png) |
+| A0076 | La route de ma mère | Le Coin du Lecteur | 24000.0 | 24000.0 | suspecte: photo_identique(A0097) | ![A0076](miniatures/A0076_2026-11-30.png) |
+| A0082 | Le fleuve de l'harmattan | Librairie Mont Fébé | 7000.0 | 7000.0 | suspecte: photo_identique(A0147) | ![A0082](miniatures/A0082_2026-11-30.png) |
+| A0084 | Les voix des pêcheurs | Librairie Mont Fébé | 12000.0 | 42000.0 | suspecte: ecart_prix | ![A0084](miniatures/A0084_2026-11-30.png) |
+| A0087 | Les saisons des pêcheurs | Librairie Saint-Esprit | 12000.0 | 42000.0 | suspecte: ecart_prix | ![A0087](miniatures/A0087_2026-11-30.png) |
+| A0090 | La saison des tisserands | Le Coin du Lecteur | 6000.0 | 6000.0 | suspecte: photo_identique(A0120) | ![A0090](miniatures/A0090_2026-11-30.png) |
+| A0092 | Les lettres des anciens | Bouquinerie Ndé | 25000.0 | 5000.0 | suspecte: ecart_prix | ![A0092](miniatures/A0092_2026-11-30.png) |
+| A0097 | Les promesses de ma mère | Librairie du Plateau | 8500.0 | 8500.0 | suspecte: photo_identique(A0076) | ![A0097](miniatures/A0097_2026-11-30.png) |
+| A0098 | Les voix de l'harmattan | Librairie des Peuples | 3500.0 | 3500.0 | suspecte: photo_identique(A0107) | ![A0098](miniatures/A0098_2026-11-30.png) |
+| A0107 | Le silence des pêcheurs | Librairie Saint-Esprit | 12000.0 | 12000.0 | suspecte: photo_identique(A0098) | ![A0107](miniatures/A0107_2026-11-30.png) |
+| A0109 | La pirogue des anciens | Le Grenier de la Mifi | 12000.0 | 12000.0 | suspecte: photo_identique(A0042) | ![A0109](miniatures/A0109_2026-11-30.png) |
+| A0120 | Les saisons des anciens | Librairie du Plateau | 24000.0 | 24000.0 | suspecte: photo_identique(A0090) | ![A0120](miniatures/A0120_2026-11-30.png) |
+| A0134 | Le secret de la Sanaga | Bouquinerie Ndé | 18000.0 | 18000.0 | suspecte: photo_identique(A0023) | ![A0134](miniatures/A0134_2026-11-30.png) |
+| A0147 | Les saisons du Nyong | Le Grenier de la Mifi | 8500.0 | 8500.0 | suspecte: photo_identique(A0082) | ![A0147](miniatures/A0147_2026-11-30.png) |
+| A0148 | Les ombres des tisserands | Librairie des Peuples | 8500.0 | 8000.0 | suspecte: ecart_prix | ![A0148](miniatures/A0148_2026-11-30.png) |
 
 ## 3. Volet IA : Évaluation OCR & Matrice de confusion
 | Prétraitement | Corrects | Total | Taux de réussite (%) |
@@ -99,14 +120,14 @@
 ## 6. Volet ASI : Performances, Stockage & Cache HTTP 304
 | Étape | Durée (s) |
 | :--- | :---: |
-| Mission 2 (Scrapy) | 216.5 s |
-| Mission 3 (Playwright/API) | 233.25 s |
-| Mission 4 (Téléchargements) | 1032.97 s |
-| Mission 5 (OCR/IA) | 37.46 s |
-| Volets Cyber/ASI | 0.04 s |
+| Mission 2 (Scrapy) | 217.79 s |
+| Mission 3 (Playwright/API) | 233.05 s |
+| Mission 4 (Téléchargements) | 1112.66 s |
+| Mission 5 (OCR/IA) | 91.81 s |
+| Volets Cyber/ASI | 3.79 s |
 
-- **Réponses HTTP 304 (cache) :** 0 (0 octets économisés)
-- **Volumétrie fichiers :** {'captures': {'nb_fichiers': 154, 'taille_ko': 32179.82}, 'images': {'nb_fichiers': 974, 'taille_ko': 45678.19}, 'miniatures': {'nb_fichiers': 154, 'taille_ko': 4481.16}, 'base_et_logs': {'nb_fichiers': 3, 'taille_ko': 1989.26}}
+- **Réponses HTTP 304 (cache) :** 954 (41951682 octets économisés)
+- **Volumétrie fichiers :** {'captures': {'nb_fichiers': 308, 'taille_ko': 64361.5}, 'images': {'nb_fichiers': 974, 'taille_ko': 45678.19}, 'miniatures': {'nb_fichiers': 308, 'taille_ko': 8962.36}, 'base_et_logs': {'nb_fichiers': 4, 'taille_ko': 2423.35}}
 
 ## 7. Erreurs rencontrées lors de l'exécution
 - Aucune erreur signalée.
