@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /recherche
+Disallow: /images/originaux/
+Crawl-delay: 1
+
+User-agent: GPTBot
+User-agent: CCBot
+Disallow: /
