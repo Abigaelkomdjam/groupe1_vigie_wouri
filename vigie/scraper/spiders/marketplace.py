@@ -16,6 +16,7 @@ import scrapy
 
 from vigie.client_http import CollecteurResponsable
 from vigie.config import WOURI_URL
+from vigie.images_html import tailles_proposees
 
 
 class AraigneeMarketplace(scrapy.Spider):
@@ -189,26 +190,10 @@ class AraigneeMarketplace(scrapy.Spider):
     def tailles(selecteur) -> dict:
         """Toutes les tailles proposees pour une image : {url: largeur}.
 
-        Lit l'attribut srcset ("... 400w, ... 800w") et ajoute le src si la
-        liste ne le contient pas deja.
+        La lecture du srcset est partagee avec la mission 3, qui fait le meme
+        travail sur les photos de la galerie posees par JavaScript.
         """
-        resultat = {}
         if not selecteur:
-            return resultat
-
-        for morceau in selecteur.attrib.get("srcset", "").split(","):
-            parties = morceau.split()
-            if not parties:
-                continue
-            largeur = None
-            if len(parties) > 1 and parties[1].endswith("w"):
-                try:
-                    largeur = int(parties[1][:-1])
-                except ValueError:
-                    largeur = None
-            resultat[parties[0]] = largeur
-
-        src = selecteur.attrib.get("src")
-        if src and src not in resultat:
-            resultat[src] = None
-        return resultat
+            return {}
+        return tailles_proposees(selecteur.attrib.get("srcset"),
+                                 selecteur.attrib.get("src"))
