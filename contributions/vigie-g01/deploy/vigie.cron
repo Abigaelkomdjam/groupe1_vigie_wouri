@@ -1,0 +1,4 @@
+# Installer dans la crontab du compte qui exploite la Vigie après avoir adapté le chemin.
+# Le serveur pédagogique Wouri doit déjà être accessible à l'heure du lancement.
+CRON_TZ=Africa/Douala
+0 6 * * * /bin/sh /opt/vigie-wouri/deploy/vigie-quotidienne.sh

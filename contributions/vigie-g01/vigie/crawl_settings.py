@@ -1,0 +1,14 @@
+BOT_NAME = 'vigiewouri'
+SPIDER_MODULES = ['vigie.spider']
+TWISTED_REACTOR_ENABLED = False
+LOG_ENABLED = False
+MEMUSAGE_ENABLED = False
+CONCURRENT_REQUESTS = 6
+CONCURRENT_REQUESTS_PER_DOMAIN = 6
+RETRY_ENABLED = False
+ROBOTSTXT_OBEY = False  # Application centralisée dans vigie.http.Client.
+HTTPCACHE_ENABLED = False
+COOKIES_ENABLED = False
+REDIRECT_ENABLED = False
+DOWNLOAD_HANDLERS = {'http': 'vigie.spider.Telechargement', 'https': 'vigie.spider.Telechargement'}
+ITEM_PIPELINES = {'vigie.spider.Pipeline': 100}

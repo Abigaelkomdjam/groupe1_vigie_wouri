@@ -1,0 +1,8 @@
+Scrapy>=2.20,<3
+httpx2>=2.16,<3
+playwright>=1.65,<2
+pydantic>=2.12,<3
+python-dotenv>=1.1,<2
+Pillow>=12.1,<14
+pytesseract>=0.3.13,<1
+pytest>=8,<10
